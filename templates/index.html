@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STUDENT PERFORMANCE PREDICTION</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="student">
+        <div class="container">
+            <form action="/predict" method="POST">
+            <h2 class="s-head">STUDENT PERFORMANCE PREDICTION</h2>
+            <div class="stu-name">
+                <label for="">Student Name</label>
+                <input type="text" name="stu_name" class="txt-name" placeholder="Enter the Student Name">
+            </div>
+            <div class="stu-hour">
+                <label for="">Study Hour</label>
+                <input type="text" name="study_hour" class="txt-study" placeholder="Enter the Study Hour">
+            </div>
+            <div class="attendence">
+                <label for="">Attendence</label>
+                <input type="text" name="attendence" class="txt-atten" placeholder="Enter the Attendence '%'">
+            </div>
+            <div class="previous-mark">
+                <label for="">Previous Mark</label>
+                <input type="text" name="prev_mark" class="txt-prev" placeholder="Enter the Previous Mark '%'">
+            </div>
+            <div class="Assignment Mark">
+                <label for="">Assginment Mark</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <input type="text" name="assign_mark" class="txt_assign" placeholder="Enter the Assignment Mark">
+            </div>
+            <div class="sleep-hour">
+                <label for="">Sleep Hour</label>
+                <input type="text" name="txt_sleep" class="txt-sleep" placeholder="Enter the Sleep Hour">
+            </div>
+            <div class="pred-button">
+                <button type="submit" name="pred_button">Predit Performance</button>
+            </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
